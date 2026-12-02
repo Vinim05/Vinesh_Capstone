@@ -306,10 +306,3 @@ Both members report more than 45 hours of Fall 2026 effort and an equal overall 
 | Charlie Crocker | More than 45 hours | D0–D2 Signal Generator, Storage and Dashboard responsibilities; T1, T5, T7, T8, T10; shared requirements, design and testing preparation. |
 
 The [repository](https://github.com/Vinim05/Vinesh_Capstone) lists 47 commits at the time of review. Commit history and linked meeting notes document activity but do not independently establish hours. The individual weekly notebooks must substantiate each member's total and cross-check contributions against commits and meeting records. Intended paths are `notebooks/murikinati_notebook.md` and `notebooks/crocker_notebook.md`; add working links once those separately required documents are committed. Exact hours and week-by-week evidence have not been supplied for this report.
-
-### Final handoff checklist
-
-- Synchronize the companion documents with the Section 3 baseline and incorporate the three deferred test definitions into Test Plan v1.1 or a new revision.
-- Review and approve each member's self-assessment essay; confirm proposed Spring milestones and open implementation decisions.
-- Commit both separately prepared notebooks, attach the hour evidence and verify all relative links from a fresh clone.
-- Commit this README at the repository root, tag the final reviewed commit `cs5001-final`, and submit the repository link and PDF export. Individual assessment and advisor assessment are separate submissions.
