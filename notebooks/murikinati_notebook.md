@@ -7,7 +7,7 @@
 **Project:** Prediction Market Sentiment Trading System  
 **Responsibilities:** Data Collector, Shift Detector, AI Engine, QA/Test Lead
 
-Record basis: All 14 weekly entries are reconstructed from project documents and discussions. Hours are reasonable estimates, not contemporaneous time logs; review and confirm them against personal records before submission.
+All of this was reconstructed after the fact.
 
 ## Week 1 — Project brainstorming
 
